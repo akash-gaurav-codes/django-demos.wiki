@@ -1,0 +1,1 @@
+Checkout my [Trello board.](https://trello.com/b/SBcRePcY/django-demo-pg-admissions) with **Definitions of Done** for each task and its **priority : Must-Have or Should-Have or Could-Have** 

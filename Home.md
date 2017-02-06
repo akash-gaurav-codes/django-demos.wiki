@@ -23,10 +23,18 @@ The second app, **admitForm**, implements a POST request handling _without  djan
 
 The frontend has been built with Bootstrap framework.
 
-![simple Welcome page](https://drive.google.com/open?id=0B5fHa4UxgskudEc5cjNZUVFJa2M)
-![Outliner first page](https://drive.google.com/open?id=0B5fHa4UxgskuY0VpRExBT2RjalE)
-![Outliner entry](https://drive.google.com/open?id=0B5fHa4UxgskuNW5DcEYyakpVSGM)
-![admitForm](https://drive.google.com/open?id=0B5fHa4UxgskubmQtdEw3bXhsTWc)
+Below are some screenshots:
+[[https://github.com/akash-gaurav-codes/django-demos/blob/master/demo_pg_admission/screenshots/welcome.png|alt=simple Welcome page]]
+***
 
+[[https://github.com/akash-gaurav-codes/django-demos/blob/master/demo_pg_admission/screenshots/o1.png|alt=Outliner first page]]
+***
+
+[[https://github.com/akash-gaurav-codes/django-demos/blob/master/demo_pg_admission/screenshots/o2.png|alt=Outliner entry]]
+***
+
+[[https://github.com/akash-gaurav-codes/django-demos/blob/master/demo_pg_admission/screenshots/a1.png|alt=admitForm]]
+
+***
 
 Checkout my [Trello Board](https://trello.com/b/SBcRePcY/django-demo-pg-admissions) with _Definitions of Done_ for each task and its priority (_Must-Have or Should-Have or Could-Have_)
